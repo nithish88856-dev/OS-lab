@@ -1,2 +1,0 @@
-# OS-lab
-OS lab 
